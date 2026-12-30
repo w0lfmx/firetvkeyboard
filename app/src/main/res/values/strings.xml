@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Teclado Fire TV</string>
+    <string name="title">Teclado virtual</string>
+    <string name="subtitle">Fire TV Cube · Fire OS 7.7.1.9</string>
+    <string name="switch_label">Teclado virtual</string>
+    <string name="status_enabled">Teclado virtual: ACTIVADO</string>
+    <string name="status_disabled">Teclado virtual: DESACTIVADO</string>
+    <string name="description">Desactiva el teclado virtual de Amazon para usar el teclado físico en Edge y Excel Online sin que aparezca el teclado en pantalla. Al desactivarlo se usa un teclado silencioso propio (sin interfaz); el teclado físico y el ratón siguen funcionando con normalidad.</string>
+    <string name="detail_format">IME de Amazon: %1$s\nIME activo: %2$s</string>
+    <string name="ime_empty">(ninguno)</string>
+    <string name="permission_granted">Permiso WRITE_SECURE_SETTINGS concedido.</string>
+    <string name="permission_missing">Falta el permiso WRITE_SECURE_SETTINGS. Concédelo una vez por ADB:\n%1$s</string>
+    <string name="permission_dialog_title">Permiso necesario</string>
+    <string name="permission_dialog_message">Para cambiar el teclado virtual, concede este permiso una vez desde tu PC con ADB:\n\n%1$s\n\nDespués vuelve a intentarlo.</string>
+    <string name="toast_enabled">Teclado virtual activado</string>
+    <string name="toast_disabled">Teclado virtual desactivado</string>
+    <string name="error_apply">No se pudieron cambiar los ajustes del teclado</string>
+    <string name="silent_ime_label">Teclado silencioso (Teclado Fire TV)</string>
+</resources>
